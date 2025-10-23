@@ -1,0 +1,13 @@
+{
+  "features": [
+    "age",
+    "sex_bin",
+    "priors_count",
+    "charge_felony"
+  ],
+  "protected_mapping": {
+    "0": "Caucasian (priv)",
+    "1": "African-American (unpriv)"
+  },
+  "random_state": 42
+}
